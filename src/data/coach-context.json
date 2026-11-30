@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29",
+  "generatedAt": "2026-11-30",
   "fitness": {
     "volume7d": 48.7,
     "volume28d": 191.4,
@@ -7,8 +7,8 @@
     "runs28d": 24,
     "avgPace28d": 324.6,
     "avgHr28d": 138,
-    "lastRun": "2026-11-29",
-    "lastUpdated": "2026-11-29",
+    "lastRun": "2026-11-30",
+    "lastUpdated": "2026-11-30",
     "trainingStatus": "balanced",
     "atl": 45,
     "ctl": 45,
@@ -19,8 +19,8 @@
     "runKm": 91.2,
     "avgRunPace": 328.8,
     "avgRunHr": 134,
-    "bikeCount": 5,
-    "bikeKm": 191.8,
+    "bikeCount": 6,
+    "bikeKm": 205.5,
     "longestRun": 20.7,
     "sessions": [
       {
