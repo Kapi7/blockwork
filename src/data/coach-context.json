@@ -1,42 +1,28 @@
 {
-  "generatedAt": "2026-11-30",
+  "generatedAt": "2026-12-02",
   "fitness": {
-    "volume7d": 48.7,
-    "volume28d": 191.4,
+    "volume7d": 48.5,
+    "volume28d": 190.9,
     "runs7d": 6,
     "runs28d": 24,
-    "avgPace28d": 324.6,
+    "avgPace28d": 326.9,
     "avgHr28d": 138,
-    "lastRun": "2026-11-30",
-    "lastUpdated": "2026-11-30",
+    "lastRun": "2026-12-01",
+    "lastUpdated": "2026-12-02",
     "trainingStatus": "balanced",
-    "atl": 45,
+    "atl": 41,
     "ctl": 45,
-    "tsb": 0
+    "tsb": 4
   },
   "last14Days": {
-    "runCount": 10,
-    "runKm": 91.2,
-    "avgRunPace": 328.8,
-    "avgRunHr": 134,
+    "runCount": 11,
+    "runKm": 85.8,
+    "avgRunPace": 327.8,
+    "avgRunHr": 137,
     "bikeCount": 6,
     "bikeKm": 205.5,
     "longestRun": 20.7,
     "sessions": [
-      {
-        "date": "2026-11-17",
-        "dist": 8.4,
-        "pace": 334.8,
-        "hr": 129.6,
-        "name": "Morning Run"
-      },
-      {
-        "date": "2026-11-18",
-        "dist": 10.1,
-        "pace": 324.7,
-        "hr": 134.8,
-        "name": "Morning Run"
-      },
       {
         "date": "2026-11-20",
         "dist": 18,
@@ -92,6 +78,27 @@
         "pace": 342.2,
         "hr": 122.4,
         "name": "Zwift - Lightning Lap Run in Watopia"
+      },
+      {
+        "date": "2026-12-01",
+        "dist": 2,
+        "pace": 352.8,
+        "hr": 138.1,
+        "name": "Morning Run"
+      },
+      {
+        "date": "2026-12-01",
+        "dist": 6,
+        "pace": 246.4,
+        "hr": 167.1,
+        "name": "Morning Run"
+      },
+      {
+        "date": "2026-12-01",
+        "dist": 5.1,
+        "pace": 378.1,
+        "hr": 129.6,
+        "name": "Morning Run"
       }
     ]
   },
