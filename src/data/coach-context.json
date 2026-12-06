@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-05",
+  "generatedAt": "2026-12-06",
   "fitness": {
-    "volume7d": 59.1,
-    "volume28d": 212,
-    "runs7d": 7,
-    "runs28d": 25,
-    "avgPace28d": 324.3,
+    "volume7d": 51.9,
+    "volume28d": 193.8,
+    "runs7d": 6,
+    "runs28d": 24,
+    "avgPace28d": 324.4,
     "avgHr28d": 138,
-    "lastRun": "2026-12-05",
-    "lastUpdated": "2026-12-05",
+    "lastRun": "2026-12-06",
+    "lastUpdated": "2026-12-06",
     "trainingStatus": "balanced",
-    "atl": 47,
-    "ctl": 45,
-    "tsb": -2
+    "atl": 43,
+    "ctl": 44,
+    "tsb": 1
   },
   "last14Days": {
     "runCount": 12,
@@ -20,7 +20,7 @@
     "avgRunPace": 325.6,
     "avgRunHr": 137,
     "bikeCount": 6,
-    "bikeKm": 199,
+    "bikeKm": 168,
     "longestRun": 22,
     "sessions": [
       {
