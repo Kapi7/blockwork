@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-08",
+  "generatedAt": "2026-12-09",
   "fitness": {
-    "volume7d": 65,
-    "volume28d": 198.2,
-    "runs7d": 9,
-    "runs28d": 26,
-    "avgPace28d": 323.3,
-    "avgHr28d": 139,
-    "lastRun": "2026-12-08",
-    "lastUpdated": "2026-12-08",
+    "volume7d": 59.5,
+    "volume28d": 196.4,
+    "runs7d": 7,
+    "runs28d": 24,
+    "avgPace28d": 323.4,
+    "avgHr28d": 138,
+    "lastRun": "2026-12-09",
+    "lastUpdated": "2026-12-09",
     "trainingStatus": "balanced",
     "atl": 43,
     "ctl": 45,
@@ -16,20 +16,13 @@
   },
   "last14Days": {
     "runCount": 12,
-    "runKm": 100.4,
-    "avgRunPace": 324.7,
+    "runKm": 100.5,
+    "avgRunPace": 323.7,
     "avgRunHr": 136,
     "bikeCount": 6,
     "bikeKm": 181.7,
     "longestRun": 22,
     "sessions": [
-      {
-        "date": "2026-11-25",
-        "dist": 7.5,
-        "pace": 339,
-        "hr": 126.9,
-        "name": "Morning Run"
-      },
       {
         "date": "2026-11-27",
         "dist": 20.7,
@@ -105,6 +98,13 @@
         "dist": 5.1,
         "pace": 348.9,
         "hr": 125,
+        "name": "Morning Run"
+      },
+      {
+        "date": "2026-12-09",
+        "dist": 7.6,
+        "pace": 327.9,
+        "hr": 126.2,
         "name": "Morning Run"
       }
     ]
